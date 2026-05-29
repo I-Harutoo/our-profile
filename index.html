@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+<body class="bg-blue-50 max-w-full mx-auto">
+    <h1 class="text-black font-bold text-5xl flex justify-center">チームメンバー紹介</h1>
+    <div class="flex flex-col md:flex-row gap-4 leading-relaxed">
+        <div class="flex flex-col items-center rounded bg-gray-100 shadow mx-auto w-80 p-6">
+            <img src="./mato.png" alt="的" class="w-32 h-32 mt-4">
+            <h2 class="text-black font-bold text-3xl">Jack</h2>
+            <p class="text-black text-lg">コントロールが自慢</p>
+        </div>
+        <div class="flex flex-col items-center rounded bg-gray-100 shadow mx-auto w-80 p-6">
+            <img src="./danbell.png" alt="ダンベル" class="w-24 h-24 mt-4">
+            <h3 class="text-black font-bold text-3xl">Armstrong</h3>
+            <p class="text-black text-lg">パワーが自慢</p>
+        </div>
+        <div class="flex flex-col items-center rounded bg-gray-100 shadow mx-auto w-80 p-6">
+            <img src="./kasikoi.jpg" alt="さえてる" class="w-32 h-32 mt-4">
+            <h4 class="text-black font-bold text-3xl">Jackson</h4>
+            <p class="text-black text-lg">データ分析が得意</p>
+        </div>
+    </div>
+        <div class="flex flex-col leading-relaxed mt-10 mx-auto pl-5 mx-4 bg-green-100 w-80 flex-wrap rounded-lg">
+            <h5 class="text-sm">横に並べるために使用したFlexbox</h5>
+            <ul class="list-disc text-xs">
+                <li>flex:flexboxを使用するため。</li>
+                <li>justify-center:要素を中央に配置したかったから。</li>
+                <li>items-center:縦方向の中央に揃えたかったから。</li>
+            </ul> 
+            <h6 class="mt-5 text-sm">スマホで縦並びにするために使用した方法</h6>
+            <p class="text-xs">flex-col:携帯画面の場合でも見やすいように縦に並べたかったから。</p>
+            <h7 class="mt-5 text-sm">詰まった個所と解決方法</h7>
+            <p class="text-xs">三人の紹介カードを横に並べたかった。</p>
+            <p class="text-xs">→md:grid-cols-3を使用して解決した。</p>
+            <h8 class="mt-5 text-sm">判断が必要だった点と判断理由</h8>
+            <p class="text-xs">A:w-96</p>
+            <p class="text-xs">B:w-80</p>
+            <p class="text-xs">Bを選択→スマホの画面でも紹介欄がカード状に見えるようにしたかった。</p>
+            <p class="text-xs">Go Live先のサイトで開発者ツールを使って確認した。</p>
+            <h9 class="text-sm">スマホ幅での並び順</h9>
+            <p class="text-xs">タイトル→人物紹介→pr文</p>
+            <p class="text-xs">理由:何のことについて書いているのか理解しやすい順番にした。</p>
+            <h10 class="text-sm mt-6">AIを使用した箇所</h10>
+            <p class="text-xs">w-〇の使用可能な数字を尋ねた。</p>
+            <p class="text-xs">→w-80を選択した。</p>
+        </div>
+</body>
+</html>
